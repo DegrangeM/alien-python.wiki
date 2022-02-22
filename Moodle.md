@@ -30,6 +30,5 @@ Il ne vous reste plus qu'à cocher les questions que vous souhaitez ajouter, pui
 
 Pour éviter d'encombrer votre banque de question, vous pouvez créer une catégorie et lors de l'importation choisir la catégorie dans laquelle ajouter les questions.
 
-![image](https://user-images.githubusercontent.com/53106394/155230451-a246e462-0a09-4d45-a183-1ed53849042d.png)
 
 
